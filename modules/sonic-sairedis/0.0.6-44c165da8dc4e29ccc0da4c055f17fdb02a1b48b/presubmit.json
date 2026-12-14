@@ -71,7 +71,8 @@
     "@sonic-sairedis//unittest/meta:tests",
     "@sonic-sairedis//unittest/proxylib:tests",
     "@sonic-sairedis//unittest/saidump:tests",
-    "@sonic-sairedis//unittest/saisdkdump:tests"
+    "@sonic-sairedis//unittest/saisdkdump:tests",
+    "@sonic-sairedis//unittest:test_syncd_init_common"
   ],
   "host_platforms": {
     "amd64": "@sonic_build_infra//platforms:x86_64_trixie",
